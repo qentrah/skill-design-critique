@@ -6,6 +6,12 @@ An open Qentrah agent skill for reviewing interfaces against product goals, acce
 
 Turn a vague design review into a concise, actionable checklist.
 
+## Install
+
+```bash
+npx @qentrah/skills add design-critique
+```
+
 ## Structure
 
 - `SKILL.md` — the portable instructions consumed by an AI agent.
